@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-havila-green: #075B43;
+  --color-havila-dark: #173D30;
+  --color-havila-gold: #F5B900;
+  --color-havila-gold-hover: #DFA800;
+  --color-havila-cream: #F6F7F4;
+  --color-havila-stone: #ECEEE9;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

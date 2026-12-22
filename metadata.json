@@ -1,0 +1,6 @@
+{
+  "name": "Havila Consultant",
+  "description": "Official real estate website for Havila Consultant featuring the 5-bedroom fully furnished duplex with BQ at Richard City, Kwarnde, Benue State.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
